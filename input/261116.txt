@@ -1,0 +1,13 @@
+Verschiedene Punkte die angegangen werden sollen, in der reihenfolge der feststellung und nicht der priorität
+
+
+Verbesserung:
+Punkt 6 im AGENT_WOFKFLOS Gitflow muss noch um den flow mit den push mit dem hauptrepository enthalten. Aktuell ist der input gerade nicht intutiv (puhkt 3). Dieser kommt ja enktkopperlt
+
+
+Neue Initiative: Dokumentation als slides
+
+Neue INitiative: Sandbox mit Whitelist versehen für die Interentzugänge
+
+Neue Initiative: Review aller Rollen, feststellen wann security reviews gemacht werden und wann nicht. Weiter: Die Dokumentation in den Produkten auf dem Level Menschenlesbar passieren auch nicht automatisch, die Architektur top down fehlt und die Struktur des resultierenden codes ist sehr flach.
+

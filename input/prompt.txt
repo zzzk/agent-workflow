@@ -1,0 +1,8 @@
+Schau mal in den input folder, die neuste datei vom 26. dezember. die vom november kannst du vorerst ignorieren. Es gibt zwei punkte die im aktuellen workflow fehlen: Business-Analyse -> wir starten direkt mit der planung anstelle einer umfassenden          
+  busienssanalyse die das zeil formuliert. Dann kommen detailfragen ohne dass der kontext gut gefestigt ist, die sich aber allenfalls erübrigen würden. können wir eine neue Rolle        
+  einführen Business-Analyst?                                                                                                                                                             
+                                                                                                                                                                                          
+  Zweitens: Der Architekt schreibt nur tesxt, die übersicht für den Menschen geht verlorden. Der Architekt sollte immer gleichzeitig die Zusammenfassung für den Menschen mit Bildern     
+  nachziehen wenn es änderungen gibt.                                                                                                                                                     
+                                                                                                                                                                                          
+  Im konkreten fall war das business sehr security-lastig, weshalb dies ausgeprät ist im rückfluss, muss aber nicht immer so sein.                                                        
