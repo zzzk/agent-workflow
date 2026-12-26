@@ -1,0 +1,13 @@
+Neue Einträge in FRAMEWORK_RUECKFLUSS.md
+Für eine Technologie-Optionen-Analyse gibt es im REQUIREMENTS-Ablauf keinen Baustein.
+ZIELARCHITEKTUR mit Beschränkung auf ein Thema ist nicht geregelt: Pflichtpunkte R1/R2.
+Der Marker «Noch nicht ausgefüllt» passt nicht zu einer Zielarchitektur, die nur teilweise entschieden ist.
+Der Scratchpad-Ordner fehlte beim Start.
+Detailfragen kamen vor dem groben Rahmen. Der Nutzer wünscht eine Rahmen-Runde zuerst.
+Bei offenen Markern gegenüber dem Wunsch nach «Rahmen zuerst» ist nicht geregelt, was Vorrang hat.
+Die ID-Regel lässt offen, wie mit reinen Begriffsanpassungen umzugehen ist.
+Rolle «Business Analyst» fehlt. Hinweis des Nutzers an den Workflow-Ersteller.
+Lesbare Architektur-Doku mit Visualisierung fehlt. Frage: Architekt oder eigene Rolle?
+ueberblick.md hat keine Pflege-Zuständigkeit und keinen Baustein für reine Darstellungsänderungen.
+KLAERUNG (b) zieht ziel.md nicht automatisch nach.
+SPEC_REVIEW kennt bewusst zurückgestellte Fragen ausserhalb des Marker-Formats nicht.
